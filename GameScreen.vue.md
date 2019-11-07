@@ -10,7 +10,14 @@ This is a view component which displays the current game state.
 
 
 ### Data:
-`column1`, `column2`, `column3`, `row`, `column4`, `column5`, `column6`, and `bigBall`: All of these are data backing fields that are filled when the `created()` lifecycle hook is called.
+`column1`, 
+`column2`, 
+`column3`, 
+`row`, 
+`column4`, 
+`column5`, 
+`column6`, 
+`bigBall`: All of these are data backing fields that are filled when the `created()` lifecycle hook is called.
 
 ### Computed properties:
 `getBigBall()`: Returns the last drawn ball value from the Vuex store. If the value is null or undefined, we return `0`;
